@@ -1,0 +1,180 @@
+/* .blue {
+    width: 100px;
+    height: 100px;
+    background-color: #2b0bfc;
+}
+
+.red {
+    position: absolute;
+    top: 50px;left: 50px;
+    width: 100px;
+    height: 100px;
+    background-color:#ff0000;
+}
+
+.yellow{
+    position: absolute;
+    top: 100px;left: 100px;
+    width: 100px;
+    height: 100px;
+    background-color:#dde335;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #fff4d9;
+    
+
+}
+
+.container {
+    max-width: 1200;
+    margin: 0 auto;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.boy_title {
+    font-weight: 800;
+    font-size: 200px;
+}
+
+.boy_sm-title1 {
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 316%;
+    letter-spacing: 0.02em;
+    color: #2a1804;
+    width: 100%;
+    height: 80px;
+    background-color: #cac4ad;
+}
+
+.boy_sm-title {
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 316%;
+    letter-spacing: 0.02em;
+    color: #2a1804
+}
+
+.cards {
+    width: 100%;
+    height: 1000px;
+    background-color: #fff4d9;
+    position: relative;
+}
+
+.card1 {
+    position: absolute;
+    top: 100px;
+    left: 10px;
+    width: 800px;
+    height: 600px;
+}
+
+.card2 {
+    position: absolute;
+    top: 0px;
+    left: 550px;
+    width: 800px;
+    height: 600px;
+}
+
+.card3 {
+    position: absolute;
+    top: 100px;
+    left: 1100px;
+    width: 800px;
+    height: 600px;
+}
+
+.card_img {
+    width: 680px;
+    height: 800px;
+}
+
+.my_title {
+    font-weight: 400;
+    font-size: 80px;
+    line-height: 105%;
+    letter-spacing: 0.02em;
+    color: #2a1804;
+    margin-bottom: 100px;
+}
+
+.my_img {
+  width: 100%;
+    height: 1540px;
+    margin-bottom: 150px;
+}
+.my_sm-title{
+font-weight: 400;
+font-size: 24px;
+line-height: 125%;
+letter-spacing: 0.02em;
+color: #2a1804;
+}
+.week_cards{ 
+    justify-content: center;
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   row-gap: 100px;
+   padding-left: 110px;
+   padding-top: 100px;
+   margin-bottom: 60px;
+   
+  
+}
+.week_card{
+width: 390px;
+height: 640px;
+padding-left: 15px;
+}
+.week_img{
+    width: 360px;
+    height: 460px;
+
+}
+.week_lg-title{
+font-weight: 400;
+font-size: 23px;
+line-height: 136%;
+letter-spacing: 0.02em;
+color: #2a1804;
+padding-left: 20px;
+}
+.week_title{
+font-weight: 400;
+font-size: 18px;
+line-height: 147%;
+color: #2a1804;
+padding-left: 20px;
+}
+footer{
+    width: 100%;
+    height: 90px;
+    background-color: #fbeea2;
+}
+.footer_title{
+font-weight: 400;
+font-size: 20px;
+line-height: 150%;
+letter-spacing: 0.02em;
+color: #2a1804;
+margin-bottom: 35px;
+}
+.footer_desc{
+font-weight: 400;
+font-size: 15px;
+line-height: 147%;
+letter-spacing: 0.03em;
+color: #2a1804;
+}
